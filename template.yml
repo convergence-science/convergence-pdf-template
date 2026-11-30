@@ -37,3 +37,7 @@ parts:
     description: >
       An abstract is a short summary of your research paper or report.
     max_words: 500
+  - id: acknowledgements
+    description: >
+      Acknowledgements are a section of your research paper or report where you can thank and recognize individuals, organizations, or institutions that have contributed to your work. This may include funding sources, collaborators, mentors, or anyone who provided support or assistance during the research process.
+    max_words: 1000

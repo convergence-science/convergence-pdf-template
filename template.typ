@@ -93,6 +93,16 @@
 
 [-CONTENT-]
 
+[# if parts.acknowledgements #]
+
+#pagebreak()
+#text(11pt, weight: "bold", (smallcaps("Acknowledgements")))
+
+[-parts.acknowledgements-]
+#pagebreak()
+
+[# endif #]
+
 [# if doc.bibtex #]
 #bibliography("[-doc.bibtex-]", title: text(10pt, "References"), style: "ieee")
 [# endif #]
