@@ -86,7 +86,7 @@
   let logo = [
     #venueLogo
     #align(center)[
-      #text(size: 8pt, weight: "light",font: theme.font)[#link(venueUrl, venueUrl)]
+      #text(size: 7pt, weight: "light",font: theme.font)[#link(venueUrl, venueUrl)]
     ]
     #v(13pt)
   ]
